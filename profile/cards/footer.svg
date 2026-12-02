@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="110" viewBox="0 0 1280 110" role="img" aria-label="Profile Footer">
+<style>
+@font-face {
+  font-family: 'Fragment Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+
+            .ftr-clip {
+              animation: ftrType 9s steps(59, end) -3.9s infinite;
+            }
+            @keyframes ftrType {
+              0% { width: 0px; }
+              45%, 88% { width: 658.3px; }
+              96%, 100% { width: 0px; }
+            }
+            .ftr-cur {
+              animation: ftrCur 9s steps(59, end) -3.9s infinite;
+            }
+            @keyframes ftrCur {
+              0% { transform: translateX(0px); }
+              45%, 88% { transform: translateX(660.3px); }
+              96%, 100% { transform: translateX(0px); }
+            }
+            
+.reduced-layer { display: none; opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .anim-layer { display: none !important; }
+  .reduced-layer { display: inline !important; opacity: 1 !important; }
+  .reveal-item { opacity: 1 !important; transform: none !important; }
+  .typing-dot-group { display: none !important; }
+}
+</style>
+<defs>
+<clipPath id="ftrClip"><rect class="ftr-clip" x="303.8" y="24" width="0" height="36"/></clipPath>
+</defs>
+<rect x="0.75" y="0.75" width="1278.50" height="108.50" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+<g class="anim-layer" clip-path="url(#ftrClip)"><text x="303.8" y="50.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="18" fill="#F3EEE6" text-anchor="start" >Thanks for stopping by — let&#x27;s build something that scales.</text></g><rect class="anim-layer ftr-cur" x="303.8" y="35" width="10" height="19" rx="2" fill="#FF8A3D"/>
+<g class="reduced-layer"><text x="303.8" y="50.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="18" fill="#F3EEE6" text-anchor="start" >Thanks for stopping by — let&#x27;s build something that scales.</text><rect x="964.2" y="35" width="10" height="19" rx="2" fill="#FF8A3D"/></g>
+<text x="640.0" y="82.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11.5" fill="#A29C94" text-anchor="middle" >Crafted in Cebu, Philippines · Auto-updated daily via GitHub Actions</text>
+</svg>

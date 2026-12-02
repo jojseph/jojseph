@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-label="Joseph Novabos GitHub Achievements">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+@font-face {
+  font-family: 'Fragment Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+
+                .ach-0 {
+                  transform-origin: 400.0px 148.0px;
+                  animation: achSpinIn 0.8s ease-out 0.00s both, achFlip 7s ease-in-out 2.00s infinite;
+                }
+                
+
+                .ach-1 {
+                  transform-origin: 640.0px 148.0px;
+                  animation: achSpinIn 0.8s ease-out 0.14s both, achFlip 7s ease-in-out 2.90s infinite;
+                }
+                
+
+                .ach-2 {
+                  transform-origin: 880.0px 148.0px;
+                  animation: achSpinIn 0.8s ease-out 0.28s both, achFlip 7s ease-in-out 3.80s infinite;
+                }
+                
+
+            @keyframes achSpinIn {
+              0% { opacity: 0; transform: scale(0.4) rotate(-90deg); }
+              100% { opacity: 1; transform: scale(1) rotate(0deg); }
+            }
+            @keyframes achFlip {
+              0%, 82%, 100% { transform: scaleX(1); }
+              89% { transform: scaleX(0.08); }
+              94% { transform: scaleX(-1); }
+              97% { transform: scaleX(0.08); }
+            }
+            
+.reduced-layer { display: none; opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .anim-layer { display: none !important; }
+  .reduced-layer { display: inline !important; opacity: 1 !important; }
+  .reveal-item { opacity: 1 !important; transform: none !important; }
+  .typing-dot-group { display: none !important; }
+}
+</style>
+
+<rect x="0.75" y="0.75" width="1278.50" height="258.50" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+<text x="32.0" y="38.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11.5" fill="#A29C94" text-anchor="start" >GITHUB ACHIEVEMENTS</text>
+<text x="32.0" y="68.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="25" fill="#F3EEE6" text-anchor="start" >Earned Badges</text>
+<g class="ach-0 reveal-item"><polygon points="443.3,123.0 443.3,173.0 400.0,198.0 356.7,173.0 356.7,123.0 400.0,98.0" fill="#FF8A3D"/><polygon points="435.5,127.5 435.5,168.5 400.0,189.0 364.5,168.5 364.5,127.5 400.0,107.0" fill="none" stroke="#0F1012" stroke-opacity="0.25" stroke-width="2"/><g transform="translate(400.0,148.0)"><path d="M-16,10 Q-8,-14 14,-14 Q6,-2 12,10 Q2,6 -16,10 Z" fill="#0F1012"/><circle cx="4" cy="-6" r="2.2" fill="#FFD45C"/></g><rect x="422.0" y="170.0" width="32" height="20" rx="10" fill="#0F1012" stroke="#FF8A3D" stroke-width="1.5"/><text x="438.0" y="184.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#FF8A3D" text-anchor="middle" >x2</text></g>
+<text x="400.0" y="226.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6" text-anchor="middle" >Pull Shark</text>
+<g class="ach-1 reveal-item"><polygon points="683.3,123.0 683.3,173.0 640.0,198.0 596.7,173.0 596.7,123.0 640.0,98.0" fill="#FFD45C"/><polygon points="675.5,127.5 675.5,168.5 640.0,189.0 604.5,168.5 604.5,127.5 640.0,107.0" fill="none" stroke="#0F1012" stroke-opacity="0.25" stroke-width="2"/><g transform="translate(640.0,148.0)"><polygon points="-3,-18 -14,2 -2,2 -6,18 14,-4 1,-4" fill="#0F1012"/></g></g>
+<text x="640.0" y="226.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6" text-anchor="middle" >Quickdraw</text>
+<g class="ach-2 reveal-item"><polygon points="923.3,123.0 923.3,173.0 880.0,198.0 836.7,173.0 836.7,123.0 880.0,98.0" fill="#8FD694"/><polygon points="915.5,127.5 915.5,168.5 880.0,189.0 844.5,168.5 844.5,127.5 880.0,107.0" fill="none" stroke="#0F1012" stroke-opacity="0.25" stroke-width="2"/><g transform="translate(880.0,148.0)"><path d="M0,-18 C8,-10 10,2 6,12 L-6,12 C-10,2 -8,-10 0,-18 Z" fill="#0F1012"/><circle cx="0" cy="-3" r="3.5" fill="#8FD694"/><path d="M-5,14 L0,21 L5,14 Z" fill="#FF8A3D"/></g></g>
+<text x="880.0" y="226.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6" text-anchor="middle" >YOLO</text>
+</svg>
